@@ -1,5 +1,5 @@
 const Joi = require("joi");
-
+const jai;
 const schemaPatient = Joi.object({
   name: Joi.string().min(3).max(50).trim().required(),
   email: Joi.string().email().required(),
